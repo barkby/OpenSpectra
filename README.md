@@ -1,3 +1,11 @@
+🚧 Project Status
+
+Spectra is currently in the architecture and standards phase.
+
+Before significant code is written, the project is establishing its core principles, technical standards, SDKs and governance model to ensure a stable, extensible foundation for the community.
+
+If you'd like to help shape the future of Spectra, we'd love to have you involved.
+
 <div align="center">
 
 # SPECTRA
